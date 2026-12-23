@@ -23,7 +23,7 @@
 ## Merging with the dataset
 1. Observation timestamps are floored to daily dates (`ci_valid_date`) and merged with the clearing-index table on that date. Hour-level precision isn’t possible because SMFs publish day-level values, so every hour of the same day inherits the same clearing index.
 2. After the join, the notebook counts missing clearing-index rows and prints a warning if any dates fell outside the archive window or lacked data for the target shed.
-3. Rows with `clearing_index < CLEARING_INDEX_THRESHOLD` are filtered out, and the surviving records are written to `OUTPUT_DATA_PATH`.
+3. The notebook retains `clearing_index <= CLEARING_INDEX_THRESHOLD` and writes those records to `OUTPUT_DATA_PATH`. It decodes `1000+` as 1000. The Utah manuscript instead specifies **CI < 1,000** (printed p. 6). See the [comparison](../docs/data/denver_ventilation.md) before reusing this filter.
 
 ## Design justification
 - **Archive selection:** AFOS delivers structured text with uniform formatting, unlike the DAQ PDFs. It is scriptable via URL parameters and contains the same numbers shown on weather.gov.

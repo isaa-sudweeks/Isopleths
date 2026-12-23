@@ -53,8 +53,6 @@ and [HMS product information](https://www.ospo.noaa.gov/products/land/hms.html).
 
 ## Analysis integration
 
-The Utah smoke notebook expects separate daily shapefiles. These annual layers
-still need a Colorado adapter that selects polygon dates and tests overlap with
-the Rocky Flats North monitor or Jefferson County. Preserve missing-data states
-and handle NOAA observation times and AQS local dates explicitly. This download
-does not yet classify Colorado observations as smoke or no-smoke.
+The [Colorado partition workflow](colorado_partitions.md) intersects
+annual polygons with Jefferson County and records daily PM2.5 confirmation,
+coverage and uncertainty. The archives alone do not establish surface smoke.

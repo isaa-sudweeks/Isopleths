@@ -118,8 +118,7 @@ North (39.912795, -105.188575), using great-circle distance.
 EPA's inventory lists Boulder POC 3 data starting in 2023 and extending through
 April 30, 2026. CDPHE lists hourly PM2.5 reporting and documents this POC's
 operation beginning in August 2023; its 2025 network plan reports a 2024 annual
-mean, confirming actual 2024 measurements exist. Hourly completeness during
-2024–2025 still needs to be audited. This is a nearby proxy, not a co-located
+mean, confirming actual 2024 measurements exist. The [hourly audit](colorado_partitions.md) reports 2024–2025 coverage. This is a nearby proxy, not a co-located
 measurement. Do not automatically combine continuous and 24-hour POCs.
 
 Sources:

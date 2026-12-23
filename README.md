@@ -11,6 +11,12 @@ At a high level, the workflow is:
 5. Fit interpolation surfaces with spline, RBF, and Gaussian process methods.
 6. Export contour plots, 3D surfaces, and summary statistics used for interpretation.
 
+## Data sources
+
+Document every dataset in the [data source register](docs/data/README.md)
+when adding or using it, including inputs stored outside Git. Follow the
+[repository instructions](AGENTS.md) and keep each record current.
+
 ## Quickstart
 
 Create an environment and install the notebook dependencies:
@@ -290,7 +296,7 @@ The root [`requirements.txt`](requirements.txt) is intended to cover the current
 
 ## External Data And API Dependencies
 
-Several parts of the workflow rely on external data or services:
+See the [data source register](docs/data/README.md) for acquisition details and provenance.
 
 - EPA AQS
   - Raw air quality measurements.
@@ -298,6 +304,9 @@ Several parts of the workflow rely on external data or services:
   - Solar radiation and station metadata.
 - Iowa Environmental Mesonet AFOS archive
   - Historical smoke-management forecast text products used to derive clearing index.
+- NOAA National Blend of Models
+  - [Rocky Flats North ventilation forecasts](docs/data/denver_ventilation.md).
+    Rebuilding the extract requires the optional Python package `eccodes`.
 - HMS smoke shapefiles
   - Smoke vs non-smoke day classification in the smoke notebook.
 

@@ -1,0 +1,6 @@
+dt,dt_utc,VOC,NOx,Ozone,solar_radiation_w_m2,clearing_index,issue_time_utc,season,day_type,voc_species_present,any_review_qualifier,negative_NO,any_negative_core,smoke_status,pm_uncertain
+2025-09-02 10:00:00,2025-09-02 17:00:00+00:00,12.3852,2.8,55.0,822.8533333,158.03303,2025-09-02 12:00:00+00:00,fall,weekday,58,True,False,False,smoke,False
+2025-09-02 11:00:00,2025-09-02 18:00:00+00:00,7.3265,1.2,58.0,892.5866667,321.80575,2025-09-02 12:00:00+00:00,fall,weekday,58,True,True,False,smoke,False
+2025-09-02 12:00:00,2025-09-02 19:00:00+00:00,6.1379,1.1,57.0,892.5866667,557.96245,2025-09-02 12:00:00+00:00,fall,weekday,58,True,True,False,smoke,False
+2025-09-24 11:00:00,2025-09-24 18:00:00+00:00,9.8914,1.4,49.0,808.9066667,147.70157,2025-09-24 12:00:00+00:00,fall,weekday,57,False,False,False,smoke,False
+2025-09-24 12:00:00,2025-09-24 19:00:00+00:00,10.7851,1.7,50.0,801.9333333,160.26513,2025-09-24 12:00:00+00:00,fall,weekday,22,False,False,False,smoke,False
